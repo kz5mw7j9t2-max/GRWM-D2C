@@ -1,0 +1,77 @@
+.klaviyo-form-section {
+  background-color: #FCFBF3;
+  padding: 48px 82px 64px;
+  font-family: var(--fontFont);
+}
+
+.klaviyo-form-wrapper {
+  max-width: 540px;
+  margin: 32px auto 0;
+}
+
+.klaviyo-form {
+  display: flex;
+  gap: 10px;
+}
+
+.klaviyo-form input {
+  flex: 1;
+  padding: 16px 18px;
+  border-radius: 8px;
+  border: 1px solid rgba(83, 58, 45, 0.25);
+  background: #FFFFFF;
+  font-family: var(--fontFont);
+  font-size: 16px;
+  color: #533A2D;
+}
+
+.klaviyo-form input::placeholder {
+  color: rgba(83, 58, 45, 0.55);
+}
+
+.klaviyo-form button {
+  padding: 16px 28px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(268deg, #8FC7A5 0.01%, #A8D5BA 50.51%);
+  color: #294A35;
+  font-family: var(--fontFont);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.klaviyo-form button:hover {
+  filter: brightness(1.06);
+}
+
+.klaviyo-form-success {
+  background: #F9F1E9;
+  border: 1px solid #A8D5BA;
+  color: #533A2D;
+  padding: 16px 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+@media (max-width: 768px) {
+  .klaviyo-form-section {
+    padding: 40px 16px 48px;
+  }
+  .klaviyo-form {
+    flex-direction: column;
+  }
+  .klaviyo-form button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,128 @@
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('https://www.ryzesuperfoods.com/cdn/shop/t/2676/assets/SofiaProLight.woff2?v=61744572870132496651770927846') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('https://www.ryzesuperfoods.com/cdn/shop/t/2676/assets/SofiaProRegular.woff2?v=135812384594681079561770927847') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('https://www.ryzesuperfoods.com/cdn/shop/t/2676/assets/SofiaProMedium.woff2?v=159800856426729566781770927846') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('https://www.ryzesuperfoods.com/cdn/shop/t/2676/assets/SofiaProSemiBold.woff2?v=89556225275923232521770927847') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('https://www.ryzesuperfoods.com/cdn/shop/t/2676/assets/SofiaProBold.woff2?v=75864502850013296381770927845') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('https://www.ryzesuperfoods.com/cdn/shop/t/2676/assets/SofiaProBold.woff2?v=75864502850013296381770927845') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --fontFont: 'Sofia Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body-family: var(--fontFont);
+  --font-heading-family: var(--fontFont);
+
+  --fontSize11: 80px;
+  --fontSize10: 64px;
+  --fontSize9: 48px;
+  --fontSize8: 40px;
+  --fontSize7: 32px;
+  --fontSize6: 24px;
+  --fontSize5: 20px;
+  --fontSize4: 18px;
+  --fontSize3: 16px;
+  --fontSize2: 14px;
+  --fontSize1: 12px;
+
+  --spacing-margin-left-right: 82px;
+  --margin-margin-left-right: 40px;
+  --spacingMobileSides: 16px;
+  --spacing25: 160px;
+  --spacing24: 140px;
+  --spacing23: 120px;
+  --spacing22: 100px;
+  --spacing21: 92px;
+  --spacing20: 80px;
+  --spacing19: 72px;
+  --spacing18: 64px;
+  --spacing17: 56px;
+  --spacing16: 48px;
+  --spacing15: 40px;
+  --spacing14: 36px;
+  --spacing13: 32px;
+  --spacing12: 28px;
+  --spacing11: 24px;
+  --spacing10: 20px;
+  --spacing9: 18px;
+  --spacing8: 16px;
+  --spacing7: 14px;
+  --spacing6: 12px;
+  --spacing5: 10px;
+  --spacing4: 8px;
+  --spacing3: 6px;
+  --spacing2: 4px;
+  --spacing1: 2px;
+
+  --borderRadius13: 64px;
+  --borderRadius12: 48px;
+  --borderRadius11: 40px;
+  --borderRadius10: 32px;
+  --borderRadius9: 24px;
+  --borderRadius8: 20px;
+  --borderRadius7: 18px;
+  --borderRadius6: 16px;
+  --borderRadius5: 12px;
+  --borderRadius4: 8px;
+  --borderRadius3: 6px;
+  --borderRadius2: 4px;
+  --borderRadius1: 2px;
+
+  --coffee-mainColorsDark: #533A2D;
+  --coffee-mainColorsPrimary: #A8D5BA;
+  --coffee-secondaryColorsBrand50: #f3faf6;
+  --coffee-secondaryColorsBrand100: #e4f4ea;
+  --coffee-secondaryColorsBrand200: #cce8d7;
+  --coffee-secondaryColorsBrand300: #A8D5BA;
+  --coffee-secondaryColorsBrand400: #86bd9b;
+  --coffee-secondaryColorsBrand500: #6f9f80;
+  --coffee-secondaryColorsBrand600: #5e7f69;
+  --coffee-secondaryColorsBrand700: #496453;
+
+  --tm-font: 'Sofia Pro', sans-serif;
+  --tm-text-dark: #533A2D;
+  --tm-text-accent: #5E7F69;
+  --tm-bg-card: #F9F1E9;
+  --tm-bg-section: #fcfbf3;
+  --tm-bg-section-alt: #FCFBF3;
+  --tm-border-accent: #A8D5BA;
+  --tm-nav-arrow: rgba(94, 127, 105, 1);
+}

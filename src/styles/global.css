@@ -1,0 +1,269 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--fontFont);
+  color: var(--tm-text-dark);
+  background-color: #FCFBF3;
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Typography utilities matching r-typography.css */
+.r-h1 {
+  font-family: var(--fontFont);
+  font-size: var(--fontSize11);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%;
+}
+.r-h2 {
+  font-family: var(--fontFont);
+  font-size: var(--fontSize10);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%;
+}
+.r-h3 {
+  font-family: var(--fontFont);
+  font-size: var(--fontSize9);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%;
+}
+.r-h4 {
+  font-family: var(--fontFont);
+  font-size: var(--fontSize8);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%;
+}
+.r-sh1 {
+  font-family: var(--fontFont);
+  font-size: var(--fontSize6);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%;
+}
+.r-uppercase {
+  text-transform: uppercase;
+}
+.accentColor {
+  color: #5e7f69;
+}
+
+/* Shared section header (.info__block-*) */
+.info__block-container {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 0 auto;
+}
+
+.info__block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  max-width: 650px;
+}
+
+.info__block-title {
+  color: #5E7F69;
+  font-family: var(--fontFont);
+  font-size: 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: normal;
+}
+
+.info__block-text-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.info__block-text,
+.info__block-sub_text {
+  color: #533A2D;
+  text-align: center;
+  font-family: var(--fontFont);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.15;
+  text-transform: capitalize;
+  margin: 0;
+}
+
+.info__block-sub_text {
+  color: #5E7F69;
+}
+
+.info__block-description {
+  color: #533A2D;
+  text-align: center;
+  font-family: var(--fontFont);
+  font-size: 16px;
+  line-height: 150%;
+  max-width: 650px;
+}
+
+.info__block-reviews-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.info__block-reviews-img {
+  max-width: 116px;
+}
+
+.info__block-reviews-text {
+  color: #533A2D;
+  font-family: var(--fontFont);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .info__block-title {
+    font-size: 24px;
+  }
+  .info__block-text,
+  .info__block-sub_text {
+    font-size: 48px;
+  }
+  .info__block-description {
+    font-size: 18px;
+  }
+  .info__block-reviews-text {
+    font-size: 20px;
+  }
+  .info__block-text-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .info__block {
+    gap: 8px;
+  }
+  .info__block-container {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .info__block-text,
+  .info__block-sub_text {
+    font-size: 32px;
+  }
+  .info__block-reviews-img {
+    max-width: 98px;
+  }
+}
+
+/* Shared CTA Button with Guarantee */
+.cta-button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 400px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.cta-button-with-guarantee {
+  position: relative;
+  color: #294A35;
+  background: linear-gradient(268deg, #8FC7A5 0.01%, #A8D5BA 50.51%);
+  border-radius: 8px;
+  font-family: var(--fontFont);
+  font-size: 20px;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+  width: 100%;
+  padding: 20px 28px;
+  border: solid 2px transparent;
+  gap: 8px;
+  transition: transform 0.15s ease, filter 0.15s ease;
+  text-decoration: none;
+}
+
+.cta-button-with-guarantee:hover {
+  filter: brightness(1.05);
+  color: #294A35;
+}
+
+.cta-button-with-guarantee .arrowIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.textUnderButton {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.guranteeIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.infoText {
+  font-family: var(--fontFont);
+  font-weight: 400;
+  font-size: 18px;
+  margin: 0;
+  color: #533A2D;
+}
+
+@media (max-width: 990px) {
+  .cta-button-container {
+    width: 100%;
+  }
+  .cta-button-with-guarantee {
+    font-size: 18px;
+    padding: 16px 24px;
+    margin-bottom: 8px;
+  }
+  .infoText {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,38 @@
+.r-announcement-bar {
+  background: linear-gradient(90deg, #8FC7A5 0%, #A8D5BA 50%);
+  color: #294A35;
+  width: 100%;
+  padding: 6px 16px;
+}
+
+.announcement-bar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.announcement-bar__slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.announcement-bar__slide p {
+  margin: 0;
+  font-family: var(--fontFont);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
+  color: #294A35;
+}
+
+@media (max-width: 767px) {
+  .announcement-bar__slide p {
+    font-size: 12px;
+  }
+}

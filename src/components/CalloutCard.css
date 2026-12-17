@@ -1,0 +1,116 @@
+.CalloutCard {
+  --ink: #4a2114;
+  --green: #486c4b;
+  background: radial-gradient(circle at 90% 32%, rgba(244, 219, 207, .35), transparent 24%), #fffaf2;
+  color: var(--ink);
+  font-family: var(--fontFont);
+  padding: 30px 0 42px;
+}
+
+.CalloutCard__inner { width: min(100% - 48px, 1488px); margin: 0 auto; }
+.CalloutCard__feature { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(480px, .95fr); gap: 44px; align-items: stretch; }
+
+.CalloutCard__visual {
+  position: relative;
+  min-height: 620px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--product-tint);
+  isolation: isolate;
+}
+
+.CalloutCard__visual::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; box-shadow: inset 0 0 80px rgba(71, 39, 22, .1); }
+.CalloutCard__visual img { width: 100%; height: 100%; min-height: 620px; object-fit: cover; }
+.CalloutCard__visualNote { position: absolute; z-index: 2; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(19px, 1.65vw, 28px); font-style: italic; line-height: 1.05; text-shadow: 0 2px 10px rgba(41, 25, 14, .45); transform: rotate(-6deg); }
+.CalloutCard__visualNote--top { top: 13%; right: 8%; }
+.CalloutCard__visualNote--bottom { bottom: 8%; left: 8%; }
+
+.CalloutCard__details { display: flex; flex-direction: column; justify-content: center; padding: 5px 0; }
+.CalloutCard__eyebrowRow { display: flex; align-items: center; gap: 26px; color: var(--green); font-size: 21px; font-weight: 700; letter-spacing: .08em; line-height: 1; text-transform: uppercase; }
+.CalloutCard__eyebrowRow i { height: 2px; flex: 1; background: var(--green); }
+
+.CalloutCard__headline { position: relative; margin: 20px 0; color: var(--ink); font-family: Georgia, 'Times New Roman', serif; font-size: clamp(48px, 4.4vw, 70px); font-weight: 500; letter-spacing: -.045em; line-height: .98; }
+.CalloutCard__headline::after { content: ''; position: absolute; right: 4%; bottom: -18px; width: 31%; height: 12px; border-top: 5px solid #98a87e; border-radius: 50%; transform: rotate(-4deg); }
+.CalloutCard__productName { margin: 12px 0 8px; color: #5b2c1d; font-size: clamp(27px, 2.2vw, 36px); line-height: 1.12; }
+.CalloutCard .CalloutCard__description { margin: 0; max-width: 680px; color: var(--ink); font-size: clamp(17px, 1.35vw, 22px); line-height: 1.35; }
+
+.CalloutCard__flavor { display: grid; grid-template-columns: auto 1px 1fr; align-items: center; gap: 28px; margin-top: 24px; padding: 15px 28px; border-radius: 15px; background: linear-gradient(95deg, #f2e5e6, #f5e7ed); }
+.CalloutCard__flavor strong { color: var(--green); font-size: 18px; letter-spacing: .08em; text-transform: uppercase; }
+.CalloutCard__flavor > span { width: 1px; height: 34px; background: #b99f93; }
+.CalloutCard__flavor em { font-family: Georgia, serif; font-size: 22px; white-space: pre; }
+
+.CalloutCard__priceRow { display: flex; align-items: center; gap: 27px; margin: 18px 0; }
+.CalloutCard__priceRow strong { color: var(--green); font-size: 54px; line-height: 1; }
+.CalloutCard__priceRow s { font-family: Georgia, serif; font-size: 36px; text-decoration-thickness: 2px; }
+.CalloutCard__priceRow span, .CalloutCard__cardPrice i { padding: 8px 18px; border-radius: 14px; background: #f2cfc5; color: #6b3329; font-size: 16px; font-style: normal; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+
+.CalloutCard__addButton { display: flex; align-items: center; justify-content: center; gap: 20px; width: 100%; border: 0; border-radius: 15px; padding: 17px 24px; background: linear-gradient(105deg, #3f6845, #315b3a); box-shadow: 0 7px 18px rgba(49, 91, 58, .18); color: #fff; font-size: 28px; font-weight: 700; letter-spacing: .035em; text-transform: uppercase; transition: transform 150ms ease, filter 150ms ease; }
+.CalloutCard__addButton:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.CalloutCard__addButton:focus-visible, .CalloutCard__productCard:focus-visible { outline: 3px solid #9cab7f; outline-offset: 3px; }
+.CalloutCard__addButton svg { width: 36px; fill: none; stroke: currentColor; stroke-width: 2.2; }
+
+.CalloutCard__benefits { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 25px; }
+.CalloutCard__benefit { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 5px; padding: 0 14px; border-right: 1px solid #c9b9aa; text-align: center; }
+.CalloutCard__benefit:last-child { border-right: 0; }
+.CalloutCard__benefit svg { width: 38px; height: 38px; fill: none; stroke: #6a351b; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
+.CalloutCard__benefit span { font-size: 15px; line-height: 1.1; }
+
+.CalloutCard__products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px; }
+.CalloutCard__productCard { position: relative; display: grid; grid-template-columns: 150px 1fr; min-width: 0; min-height: 246px; overflow: hidden; border: 2px solid #efe3d3; border-radius: 23px; padding: 18px 18px 18px 8px; background: rgba(255, 252, 246, .76); color: var(--ink); text-align: left; transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease; }
+.CalloutCard__productCard:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(73, 50, 31, .08); }
+.CalloutCard__productCard.is-selected { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+.CalloutCard__productCard > img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
+.CalloutCard__productCardBody { display: flex; min-width: 0; flex-direction: column; justify-content: center; gap: 10px; padding-left: 15px; }
+.CalloutCard__productCardBody > strong { font-size: 24px; line-height: 1.05; }
+.CalloutCard__productCardBody > span:not(.CalloutCard__cardPrice) { font-size: 15px; line-height: 1.25; }
+.CalloutCard__cardPrice { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; }
+.CalloutCard__cardPrice b { color: var(--green); font-size: 27px; }
+.CalloutCard__cardPrice s { font-size: 20px; }
+.CalloutCard__cardPrice i { padding: 6px 10px; border-radius: 11px; font-size: 11px; }
+.CalloutCard__check { position: absolute; top: 15px; right: 15px; display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: var(--green); color: #fff; font-size: 21px; font-weight: 700; }
+
+@media (max-width: 1180px) {
+  .CalloutCard__feature { grid-template-columns: minmax(0, .9fr) minmax(440px, 1.1fr); gap: 28px; }
+  .CalloutCard__visual, .CalloutCard__visual img { min-height: 570px; }
+  .CalloutCard__productCard { grid-template-columns: 115px 1fr; min-height: 220px; }
+  .CalloutCard__productCardBody > strong { font-size: 20px; }
+}
+
+@media (max-width: 900px) {
+  .CalloutCard { padding-top: 20px; }
+  .CalloutCard__inner { width: min(100% - 32px, 720px); }
+  .CalloutCard__feature { grid-template-columns: 1fr; }
+  .CalloutCard__visual, .CalloutCard__visual img { min-height: auto; aspect-ratio: 1.12 / 1; }
+  .CalloutCard__details { padding-top: 4px; }
+  .CalloutCard__products { grid-template-columns: 1fr; }
+  .CalloutCard__productCard { grid-template-columns: 128px 1fr; min-height: 205px; }
+}
+
+@media (max-width: 560px) {
+  .CalloutCard__inner { width: min(100% - 24px, 500px); }
+  .CalloutCard__feature { gap: 24px; }
+  .CalloutCard__visual { border-radius: 18px; }
+  .CalloutCard__visualNote { font-size: 16px; }
+  .CalloutCard__eyebrowRow { gap: 14px; font-size: 13px; }
+  .CalloutCard__headline { margin: 14px 0 18px; font-size: 42px; }
+  .CalloutCard__headline::after { bottom: -15px; }
+  .CalloutCard__productName { font-size: 25px; }
+  .CalloutCard .CalloutCard__description { font-size: 17px; }
+  .CalloutCard__flavor { grid-template-columns: 1fr; gap: 5px; padding: 14px 18px; }
+  .CalloutCard__flavor > span { display: none; }
+  .CalloutCard__flavor em { font-size: 18px; white-space: normal; }
+  .CalloutCard__priceRow { gap: 16px; }
+  .CalloutCard__priceRow strong { font-size: 44px; }
+  .CalloutCard__priceRow s { font-size: 29px; }
+  .CalloutCard__priceRow span { padding: 7px 10px; font-size: 12px; }
+  .CalloutCard__addButton { font-size: 21px; padding: 14px 20px; }
+  .CalloutCard__benefit { padding: 0 6px; }
+  .CalloutCard__benefit svg { width: 31px; height: 31px; }
+  .CalloutCard__benefit span { font-size: 11px; }
+  .CalloutCard__products { gap: 12px; margin-top: 26px; }
+  .CalloutCard__productCard { grid-template-columns: 105px 1fr; min-height: 180px; padding: 10px 12px 10px 6px; border-radius: 17px; }
+  .CalloutCard__productCardBody { gap: 7px; padding-left: 11px; }
+  .CalloutCard__productCardBody > strong { font-size: 18px; }
+  .CalloutCard__productCardBody > span:not(.CalloutCard__cardPrice) { display: none; }
+  .CalloutCard__check { width: 28px; height: 28px; top: 10px; right: 10px; font-size: 17px; }
+}
