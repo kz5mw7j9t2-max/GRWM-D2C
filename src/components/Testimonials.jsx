@@ -47,7 +47,7 @@ export default function Testimonials() {
   };
 
   return (
-    <section className="tm-pdp PDPTestimonials-section">
+    <section className="tm-pdp PDPTestimonials-section" id="reviews">
       <div className="info__block-container">
         <div className="info__block">
           <span className="info__block-title">200K+ Five Star Reviews</span>

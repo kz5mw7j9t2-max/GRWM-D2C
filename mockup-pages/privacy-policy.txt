@@ -1,0 +1,142 @@
+Privacy policy
+
+
+RYZE INC. 
+PRIVACY POLICY
+Last Updated: June 11, 2025
+ 
+
+Our Commitment to You
+
+Ryze, Inc. (“Ryze”) and its subsidiaries are committed to safeguarding the use of your personal information that we have. Ryze (referred to as “we”, “our”, and “us” throughout this notice) makes reasonable efforts to protect the security and confidentiality of the personal information we have and to ensure that such information is used for proper business purposes in connection with the management or servicing of your account. Details of our approach to privacy and how your personal information is collected and used are set forth in this privacy policy (“Privacy Policy”). 
+
+When we refer to “personal data” or “personal information” in this notice, we mean any information, data, or data element, whether in electronic or other form, that, alone or in combination with other elements, can be used to distinguish, trace, or discover your identity. Certain data privacy laws include specific elements or defined terms for what they consider to be personal data. Where such data privacy laws apply to our processing of your personal data, then the terms “personal data” and “personal information” includes the specific elements and defined terms required by such laws.
+
+ 
+
+Collecting Your Information.        2
+
+Using Your Information.        3
+
+Sharing Your Information.        3
+
+How We Use Cookies.        4
+
+Do Not Track Signals.        5
+
+Security of Your Information        5
+
+Policy for Children.        5
+
+Links to Other Websites and Third Party Practices.        5[a]
+
+Submitting Information from Outside the United States        6
+
+Exercise Your Privacy Rights        6
+
+Promotional Messaging..        7
+
+Retention Period.        7
+
+Contact Us.        7
+
+ 
+
+We reserve the right to make changes to this Privacy Policy at any time and for any reason. Any changes will be reflected in a revised policy posted on the website www.ryzesuperfoods.com (“Website”) and we will alert you that there has been a change by updating the “Revised” date displayed on the Privacy Policy. If Ryze determines that such changes materially affect your privacy rights, we will provide additional notice to you.
+
+Collecting Your Information. We may collect information about you in a variety of ways, including when you provide information directly to us or when you visit our Website. The categories of information we collect, including in the last 12 months, include:
+
+Information You Provide to Us. Generally speaking, this is information you choose to provide in connection with completing an online purchase or creating an account including: (1) commercial information, such as date of purchase, items purchased, and purchase amount; (2) customer service information, such as customer support conversations, feedback, and responses to surveys; (3) customer records information, such as your name, email, phone number, and residential address; and (4) any other information you may provide to us.
+
+We may also collect resumes, cover letters, and references from job applicants, and may collect “sensitive personal information” (as defined by applicable laws) from our employees such as social security numbers, financial account information, and health benefits information. We may use and disclose this information solely to manage your employment with us. We do not “sell” or “share” sensitive personal information.
+
+Information We Collect About You. Information our servers automatically collect when you visit, use, or browse the Website, such as your IP address, your operating system, browser version, the address of a referring website, the pages you visit on the Website, the dates and times you visit the Website, device and usage information, such as language preferences, referring URLs, country, location, information about how and when you use our services and other technical information. If you access the Website from a mobile device, information about the type of mobile device you use.
+
+We may also collect deidentified data or derive inferences from the categories of information described in this Privacy Policy. We will not reidentify, or attempt to reidentify, any deidentified information that we collect as described in this Privacy Policy.
+
+Using Your Information. Over the past 12 months, we have used your information for the following commercial and business purposes:
+
+Operate and Improve our Business. We use your information to provide our services to you, to increase the efficiency of our business, and to improve our Website, products, and services.
+Process Transactions and Facilitate Customer Service. We use your information to complete purchases, to send you confirmations and administrative messages, and to perform customer service functions.
+Marketing and Advertising. We use your information to market our services to you, to personalize the Website, and to deliver information to you that we think may be of interest to you, such as articles, news, or information about various promotions and products.
+Analytics. We use your information to help us better understand your interests and needs, such as by engaging in analysis and research regarding use of the Website and our products and services. We may monitor and analyze usage and trends to compile statistical information which we may use internally or provide to third parties.
+Security and Fraud Prevention. We use your information to perform security and fraud prevention functions for the Website.
+Required by Law. We may use your information as required by law, for compliance purposes, or as we deem necessary to investigate or remedy any actual or potential violation of our policies or to protect the rights, property, and safety of Ryze or others as we deem appropriate.
+ 
+
+Sharing Your Information. We may share the categories of information described above with third parties that provide services for us or on our behalf. We do not control these third parties or how information is used. The categories of third parties that we share information with, including in the past 12 months, include: (1) service providers and suppliers; (2) marketing partners and advertising networks; (3) data analytics providers; (4) payment processing providers; (5) our affiliates and subsidiaries; (6) social networks; and (7) other parties in connection with business transfers and for legal, safety, fraud prevention, and enforcement reasons. 
+
+ 
+
+We share your information with these third parties for the following business purposes:
+
+Operate and Improve our Business. We share your information with third party service providers that will help us provide our services to you, increase the efficiency of our business, and improve our products and services.
+Process Transactions and Facilitate Customer Service. We may share information with third-party providers that process payments on our behalf, help provide the Website and perform customer service functions.
+Marketing and Advertising. We share information with third-party providers that support online advertising, data co-operatives, mobile advertising, data analytics, social media engagement, advertising networks or any other activity that may be considered cross-behavioral advertising or direct marketing.
+Analytics. We may allow third-party service providers to use tracking technology on the Website, which will enable them to collect information about how you use the Website over time. This information may be used to, among other things, analyze and track data, determine the popularity of certain content, and better understand your online activity.
+Security and Fraud Prevention. We share information with third parties that provide security and fraud protection services for us.
+Required By Law. We may share your information as permitted or required by any applicable law in response to a subpoena or other legal process, or as we deem necessary to investigate or remedy any actual or potential violation of our policies, or to protect the rights, property, and safety of Ryze or others, as we deem appropriate.
+Transfer of Assets. If we reorganize or otherwise transfer some or all of the Website or our assets to another organization (such as in the course of a merger, dissolution, or liquidation), your information may be shared with the transferee; however, we will ask the transferee to honor commitments we made in this Privacy Policy.
+Any information collected via SMS is only shared with third parties when necessary to provide the services for which you've consented.
+We generally do not sell information as the term “sell” is traditionally understood. However, we do share data with third parties for marketing and advertising purposes, which may be interpreted as a “sale” or “sharing” under certain laws. In the past 12-months, we have shared the following categories of information to third parties for marketing and advertising purposes: (1) persistent identifiers, such as unique device identifiers, email addresses, account information, IP addresses, information related to your browser and operating system, or any information that you provided through the Website; and (2) user activity data, such data generated through your activities on the Website
+
+How We Use Cookies. The Website uses cookies, web beacons, and other tracking technologies to collect, use, and share your information with third parties as described in this Privacy Policy. These technologies are useful for storing your preferences and settings, enabling you to sign-in, gathering information such as browser type and operating system, providing interest-based advertising, combating fraud, analyzing how our Website or services perform, and fulfilling other legitimate purposes.
+
+ 
+
+Cookies used on this Website may include: (1) required cookies used to perform essential website functions, such as storing your preferences and settings; (2) social media cookies to show you ads and content based on your social media profiles and activities on other websites; (3) analytics cookies to better understand how you use the Website and to improve our Website and services; (4) advertising cookies to show you ads that are relevant to you. If you previously provided information to us, a unique identifier in the cookie may associate the information collected via the cookie with your information. We may share aggregate cookie and tracking information that does not directly identify you with third parties.
+
+ 
+
+Some content on the Website may be provided by third parties that use cookies in conjunction with other tracking technologies to collect information about you when you use the Website, which enables them to provide targeted advertising to you. We do not control these third parties’ tracking technologies or how they may be used. We may display certain advertising offers on the Website or allow service providers, advertisers, ad networks, or other third parties to advertise on the Website. Additionally, we may use third-party software to serve ads on the Website, implement email marketing campaigns, and manage other interactive marketing initiatives. This third-party software may use cookies, web beacons, or similar tracking technology to help manage and optimize your online experience with us.
+
+ 
+
+Most web browsers are set to accept cookies by default. You can usually choose to set your browser to disable or reject cookies. Be aware that disabling or rejecting cookies could affect the availability and functionality of the Website or certain portions of the Website. Please note that we may still use information we’ve collected from cookies prior to you disabling them; however, we will not collect any further information from the disabled cookies.
+
+ 
+
+Do Not Track Signals. Do Not Track (“DNT”) is a privacy preference that users can set to have their Internet browser automatically send a signal to our Website to request we not track browsing activity across different sites. There is, however, currently no universal standard for sending and receiving DNT signals. As such, we cannot promise that we respond to all DNT signals but do recognize and respond when required by applicable privacy laws, such as when HTTP header fields or Java objects are used.
+
+ 
+
+Security of Your Information. We have implemented measures designed to secure your information from accidental loss and from unauthorized access, use, alteration, and disclosure. The safety and security of your information also depends on you. Where we have given you (or where you have chosen) a password for access to certain parts of our Website, you are responsible for keeping this password confidential. We ask you not to share your password with anyone.
+
+ 
+
+Unfortunately, the transmission of information via the internet is not completely secure. Although we do our best to protect your personal information, we cannot guarantee the security of your personal information transmitted to our Website. Any transmission of personal information is at your own risk. We are not responsible for circumvention of any privacy settings or security measures contained on the Website.
+
+Policy for Children. We do not use the Website to solicit information from or market to children under the age of 18. By using the Website, you represent that you are at least 18 years of age. We encourage parents and legal guardians to monitor their children’s internet usage and to instruct their children never to provide personal information through the Website or any other website without parental consent. If you believe a child has provided personal information to us via the Website, please contact us and we will use reasonable efforts to locate and delete the information.
+
+Links to Other Websites and Third-Party Practices. The Website may contain links to third party websites. It is our intent to provide links only to other quality websites. However, we have no control over these linked websites or, for that matter, any third parties. Any information collected by websites, other than the Website, is not covered by this Privacy Policy. We are not responsible for the content or privacy and security practices and policies of any third parties, including other websites that may be linked to or from the Website. We encourage you to read the provisions of privacy policies on other websites before providing them with your personal information.
+
+Submitting Information from Outside the United States We control and operate the online and mobile resources from within the United States of America (the “U.S.”). Information collected through the Website may be stored and processed in the United States or any other country in which our vendors or we maintain facilities. Although we do not actively block or monitor visitors from other countries, the Website is directed only at visitors from the U.S. As such, this Privacy Policy is consistent with U.S. law and practice and is not adapted to other laws (including European data security and privacy laws). Ryze will apply the applicable laws of the U.S., including as embodied in this Privacy Policy in place of data protections under your home country’s law. That is, you freely and unambiguously acknowledge that this Privacy Policy, not your home country’s laws, controls how we will collect, store, process, and transfer your personal information. Similarly, the English language version of this Privacy Policy is the controlling version regardless of any translation you may attempt.
+
+Exercise Your Privacy Rights Where applicable based on privacy laws in your jurisdiction, such as the California Consumer Privacy Act (CCPA), you may have certain rights you can request that we fulfill. These rights may include:
+
+ 
+
+The Right to Know. You may request that we disclose the information that we collected about you and identify the purposes for which the information was used, whether and to whom it was shared, and what sources it was obtained from.
+The Right to Delete. You may request that we delete information that we maintain about you, subject to certain exceptions.
+The Right to Correct. You may request that we correct information that we store about you.
+The Right to Opt-Out of Your Personal Information Being Sold or Shared. You may request that we do not sell or share your information. You may opt-out of Ryze sharing or selling your information by clicking here.
+Right to Opt-Out of Targeted Advertising. You may request that we opt you out of targeted advertising.
+Right to Data Portability. You may request that we provide you with a copy of your information on file with us.
+California’s “Shine the Light” law (Section 1798.83 of the California Civil Code) permits our users who are California residents to request and obtain from us a list of what personal data (if any) we disclosed to third parties for their own direct marketing purposes in the previous calendar year and the names and addresses of those third parties. Requests may be made only once per year per person, must be sent to the email address below, and are free of charge.
+
+In order to exercise any of the rights detailed above, please contact us at privacy@ryzesuperfoods.com. We will use your email as proof of verification unless otherwise prohibited. Exercising your rights under this section will not result in any discrimination by Ryze. We will treat you the same as any other user. If you disagree or dispute a decision that has been made on the scope or application of the rights described in this clause, you may appeal this decision by contacting privacy@ryzesuperfoods.com.
+
+We will respond to your request to exercise any of the above rights in writing (including via email), or orally if requested, as soon as practicable and in any event not more than within one month after receipt of your request. In exceptional cases, we may extend this period by up to two months and we will tell you why. If you would like to exercise any of these rights, please contact us using the contact details provided above.
+
+Promotional Messaging. By signing up to our promotional lists, you are giving your express permission to Ryze and its agents or vendors the right to contact you with targeted advertising materials by email, text message (SMS), telephone or cellphone, including the use of automated, predictive, programmable, or similar automatic dialers or dialing software, or any other means of communication we may utilize to provide promotional offers. Your consent is not a condition of purchase. To the extent applicable, you expressly acknowledge that you are solely responsible for all charges billed by your mobile service provider.
+
+If you no longer wish to receive promotional communications by email, please follow the unsubscribe link located at the end of an email message. If you no longer wish to receive promotional messages by text, reply STOP, END, CANCEL, UNSUBSCRIBE, or QUIT to any mobile message from Ryze. We may share your data, including your SMS opt-in or consent status, with third parties that help us provide our messaging services, including but not limited to platform providers, phone companies, and any other vendors who assist us in the delivery of text messages.
+
+Retention Period. Ryze shall only store personal information for as long as it is required. This is determined by considering the purposes for which it was obtained in accordance with applicable laws. Our retention period is based on (1) the nature of our relationship with the data subject and (2) any legal obligations we are bound to fulfill.
+
+Contact Us. If you have questions or comments about this Privacy Policy, please email us at: privacy@ryzesuperfoods.com. If you prefer, you may also contact us at:
+
+RYZE, Inc.
+600 Congress Ave., Fl. 14
+
+Austin, TX 78701

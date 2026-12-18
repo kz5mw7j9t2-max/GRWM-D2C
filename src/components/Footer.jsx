@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import grwmLogo from '../../images/grwm-logo.png';
 import './Footer.css';
 
 export default function Footer() {
@@ -10,17 +11,14 @@ export default function Footer() {
         <div className="footer-updated__item footer-updated__item--left">
           <div className="footer-updated__logo">
             <img
-              src="https://www.ryzesuperfoods.com/cdn/shop/files/RYZE-TM-Logo-_Cream.svg?v=1757516318&width=179"
-              alt="GRWM"
-              width="179"
-              height="36"
+              src={grwmLogo}
+              alt="GRWM logo"
             />
           </div>
 
           <div className="footer-updated__description">
             <p>
-              Loaded with adaptogenic mushrooms, our blend supports everyday energy, focus and immune health for a
-              balanced routine.
+              Coffee made for women who do it all—crafted to support steady energy, clear focus, and an everyday glow.
             </p>
           </div>
 
@@ -122,26 +120,17 @@ export default function Footer() {
         <div className="footer-updated__item footer-updated__item--center">
           <ul className="footer-updated__links">
             <li>
-              <a href="https://www.ryzesuperfoods.com/pages/our-story" target="_blank" rel="noopener noreferrer">
+              <a href="/pages/our-story">
                 About The Brand
               </a>
             </li>
             <li>
-              <a href="https://www.ryzesuperfoods.com/pages/store-locator" target="_blank" rel="noopener noreferrer">
-                Store Locator
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.ryzesuperfoods.com/tools/recurring/get-subscription-access?passwordless=true"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a href="/pages/manage-subscription">
                 Manage Subscription
               </a>
             </li>
             <li>
-              <a href="https://www.ryzesuperfoods.com/pages/order-tracking" target="_blank" rel="noopener noreferrer">
+              <a href="/pages/order-tracking">
                 Track Your Order
               </a>
             </li>
@@ -160,19 +149,16 @@ export default function Footer() {
         <div className="footer-updated__item footer-updated__item--right">
           <ul className="footer-updated__policies">
             <li>
-              <a href="https://www.ryzesuperfoods.com/policies/privacy-policy">Privacy policy</a>
+              <a href="/policies/privacy-policy">Privacy policy</a>
             </li>
             <li>
-              <a href="https://www.ryzesuperfoods.com/policies/terms-of-service">Terms of sale</a>
+              <a href="/policies/terms-of-service">Terms of sale</a>
             </li>
             <li>
-              <a href="https://www.ryzesuperfoods.com/policies/refund-policy">Refund policy</a>
+              <a href="/policies/refund-policy">Refund policy</a>
             </li>
             <li>
-              <a href="https://www.ryzesuperfoods.com/pages/opt-out/">Do Not Share or Sell My Personal Information</a>
-            </li>
-            <li>
-              <a href="https://www.ryzesuperfoods.com/pages/accessibility">Accessibility</a>
+              <a href="/pages/accessibility">Accessibility</a>
             </li>
           </ul>
 

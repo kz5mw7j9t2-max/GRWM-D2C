@@ -1,28 +1,31 @@
 import React, { useState, useRef, useEffect } from 'react';
 import './Header.css';
 import grwmLogo from '../../images/grwm-logo.png';
+import riseAndShine from '../../images/products/GRWM-Rise-and-Shine-Blend.png';
+import allDayGlow from '../../images/products/GRWM-All-Day-Glow-Blend.png';
+import goldenHour from '../../images/products/GRWM-Golden-Hour-Blend.png';
 
 const SHOP_DROPDOWN_ITEMS = [
   {
     badge: 'BESTSELLER',
-    title: 'GRWM Ritual Set',
-    subtitle: '70 Servings',
-    href: 'https://www.ryzesuperfoods.com/products/mushroom-coffee#ritualset2',
-    img: 'https://www.ryzesuperfoods.com/cdn/shop/files/Medium_Roast_Ritual_Default.webp?v=1783369576&width=320',
-  },
-  {
-    badge: null,
-    title: 'Mushroom Coffee',
+    title: 'Rise & Shine',
     subtitle: '30 Servings',
-    href: 'https://www.ryzesuperfoods.com/products/mushroom-coffee#top',
-    img: 'https://www.ryzesuperfoods.com/cdn/shop/files/Coffee_30_Servings_Bag.webp?v=1779915375&width=320',
+    href: '#product',
+    img: riseAndShine,
   },
   {
     badge: null,
-    title: 'GRWM Starter Kit',
-    subtitle: '60 Servings',
-    href: 'https://www.ryzesuperfoods.com/products/mushroom-coffee#starterkit2',
-    img: 'https://www.ryzesuperfoods.com/cdn/shop/files/English.Christmas.sale.website.double-ryze-mushroom-coffee_compressed.webp?v=1796408396&width=320',
+    title: 'All Day Glow',
+    subtitle: '30 Servings',
+    href: '#product',
+    img: allDayGlow,
+  },
+  {
+    badge: null,
+    title: 'Golden Hour',
+    subtitle: '30 Servings',
+    href: '#product',
+    img: goldenHour,
   },
 ];
 
@@ -32,6 +35,9 @@ export default function Header({ cartCount = 0, onOpenCart }) {
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const dropdownRef = useRef(null);
+  const isHomePage = window.location.pathname === '/';
+  const productHref = '/products/organic-coffee#product';
+  const homeAnchor = (anchor) => `${isHomePage ? '' : '/'}#${anchor}`;
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -100,7 +106,7 @@ export default function Header({ cartCount = 0, onOpenCart }) {
                   {SHOP_DROPDOWN_ITEMS.map((item) => (
                     <a
                       key={item.title}
-                      href={item.href}
+                      href={productHref}
                       className="ryze-header__megamenu-card"
                       onClick={() => setTryNowOpen(false)}
                     >
@@ -115,23 +121,23 @@ export default function Header({ cartCount = 0, onOpenCart }) {
                   ))}
                 </div>
                 <div className="ryze-header__megamenu-footer">
-                  <a href="https://www.ryzesuperfoods.com/pages/shop-all">Shop on Demand</a>
-                  <a href="https://www.ryzesuperfoods.com/pages/gifts-bundles">Gift Sets</a>
+                  <a href={productHref}>Shop Coffee</a>
+                  <a href="/products/organic-coffee#how-to-prepare">Explore Blends</a>
                 </div>
               </div>
             )}
           </div>
 
-          <a href="#who-we-are" className="ryze-header__nav-link">
+          <a href="/pages/our-story" className="ryze-header__nav-link">
             Our Story
           </a>
-          <a href="https://www.ryzesuperfoods.com/pages/recipe-lp" className="ryze-header__nav-link">
-            Recipes
+          <a href={homeAnchor('journal')} className="ryze-header__nav-link">
+            Journal
           </a>
         </nav>
 
         {/* Center Logo */}
-        <a href="#top" className="ryze-header__logo-link" aria-label="GRWM logo">
+        <a href="/" className="ryze-header__logo-link" aria-label="GRWM homepage">
           <img
             className="ryze-header__logo"
             src={grwmLogo}
@@ -142,7 +148,7 @@ export default function Header({ cartCount = 0, onOpenCart }) {
         {/* Right Actions */}
         <div className="ryze-header__actions">
           <a
-            href="https://www.ryzesuperfoods.com/tools/recurring/get-subscription-access"
+            href="/pages/manage-subscription"
             className="ryze-header__nav-link ryze-header__manage-link"
           >
             Manage Subscription
@@ -161,7 +167,7 @@ export default function Header({ cartCount = 0, onOpenCart }) {
           </button>
 
           <a
-            href="https://www.ryzesuperfoods.com/account"
+            href={homeAnchor('newsletter')}
             className="ryze-header__icon-btn ryze-header__account-btn"
             aria-label="Account"
           >
@@ -217,25 +223,25 @@ export default function Header({ cartCount = 0, onOpenCart }) {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="ryze-header__mobile-drawer">
-          <a href="https://www.ryzesuperfoods.com/products/mushroom-coffee" onClick={() => setMobileMenuOpen(false)}>
+          <a href={productHref} onClick={() => setMobileMenuOpen(false)}>
             Try Now
           </a>
-          <a href="https://www.ryzesuperfoods.com/pages/shop-all" onClick={() => setMobileMenuOpen(false)}>
-            Shop on Demand
+          <a href={productHref} onClick={() => setMobileMenuOpen(false)}>
+            Shop Coffee
           </a>
-          <a href="https://www.ryzesuperfoods.com/pages/gifts-bundles" onClick={() => setMobileMenuOpen(false)}>
-            Gift Sets
+          <a href="/products/organic-coffee#how-to-prepare" onClick={() => setMobileMenuOpen(false)}>
+            Explore Blends
           </a>
-          <a href="#who-we-are" onClick={() => setMobileMenuOpen(false)}>
+          <a href="/pages/our-story" onClick={() => setMobileMenuOpen(false)}>
             Our Story
           </a>
-          <a href="https://www.ryzesuperfoods.com/pages/recipe-lp" onClick={() => setMobileMenuOpen(false)}>
-            Recipes
+          <a href={homeAnchor('journal')} onClick={() => setMobileMenuOpen(false)}>
+            Journal
           </a>
-          <a href="https://www.ryzesuperfoods.com/tools/recurring/get-subscription-access" onClick={() => setMobileMenuOpen(false)}>
+          <a href="/pages/manage-subscription" onClick={() => setMobileMenuOpen(false)}>
             Manage Subscription
           </a>
-          <a href="https://ryzesuperfoods.com/help" onClick={() => setMobileMenuOpen(false)}>
+          <a href={homeAnchor('faq')} onClick={() => setMobileMenuOpen(false)}>
             Contact Us
           </a>
         </div>

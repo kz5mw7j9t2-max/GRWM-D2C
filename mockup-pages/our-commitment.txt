@@ -1,0 +1,46 @@
+Our Commitment
+Wellness should be accessible to every person, in every way.
+
+RYZE Superfoods is committed to providing a website and digital experience that is accessible to the widest possible audience, regardless of ability or technology. We actively work to increase the accessibility and usability of our website, and in doing so, adhere to the available standards and guidelines.
+
+We believe that every customer—whether browsing our products, reading our content, or completing a purchase—should be able to do so with ease and dignity. Accessibility is not an afterthought at RYZE; it is a core part of how we build and maintain our digital presence.
+
+What We're Doing
+Ongoing actions we take to maintain and improve accessibility.
+
+Ensuring all interactive elements are fully keyboard-navigable and have visible focus indicators
+Providing meaningful alternative text for all product images, illustrations, and media
+Maintaining color contrast ratios that meet or exceed WCAG AA requirements (4.5:1 for text)
+Designing responsive layouts that function well across screen sizes and with zoom up to 200%
+Testing with screen readers (NVDA, VoiceOver, JAWS) and other assistive technologies
+Using semantic HTML, proper heading hierarchy, and ARIA labels throughout our site
+Training our content and development teams on accessibility best practices
+Including accessibility criteria in our design reviews and QA testing processes
+Known Limitations
+We're transparent about areas where we're still improving.
+
+While we strive for comprehensive accessibility, some areas of our website may not yet be fully optimized. Known limitations may include certain third-party content or embedded tools (such as payment processors or social media integrations) that are not entirely within our control. We are actively working with our partners and vendors to address these gaps.
+
+We regularly review our site for issues and are committed to fixing accessibility barriers as they are identified. If you encounter a problem, please let us know—your feedback directly informs our improvement roadmap.
+
+Third-Party Content
+How we handle content and tools from external providers.
+
+Our website may include content, widgets, or integrations from third-party providers (such as reviews, payment gateways, or analytics). While we make every effort to select accessible third-party tools and advocate for accessibility improvements with these vendors, we cannot guarantee full conformance of content we do not directly control. We encourage you to contact us if you encounter difficulties with any part of our site.
+
+Report an Accessibility Issue
+Your experience matters—help us make RYZE better for everyone.
+
+We take accessibility feedback seriously. If you experience any difficulty accessing content, navigating our website, or completing a transaction, we want to hear from you. Our team will work to respond within 2 business days and provide an accessible alternative where possible.
+
+Get in Touch
+Reach our dedicated accessibility team for questions, concerns, or to report a barrier.
+
+✉️ accessibility@ryzesuperfoods.com
+📧 Email preferred for detailed reports ⏱️ Response within 2 business days
+When reporting an issue, it helps to include:
+A description of the problem you encountered
+The page URL or section of the site where the issue occurred
+The device, browser, and any assistive technology you were using
+Any screenshots or screen recordings, if possible
+Your preferred method of contact for follow-up

@@ -1,0 +1,69 @@
+.grwm-benefits-section {
+  background-color: #F9F1E9;
+  padding: 76px 24px;
+}
+
+.grwm-benefits-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grwm-benefits-header {
+  margin-bottom: 44px;
+}
+
+.grwm-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.grwm-benefit-tile {
+  background-color: #FCFBF3;
+  border-radius: 20px;
+  padding: 28px;
+  border: 1px solid rgba(94, 127, 105, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.grwm-benefit-tile__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #5E7F69;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+.grwm-benefit-tile__desc {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #533A2D;
+}
+
+.grwm-benefits-cta {
+  margin-top: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .grwm-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .grwm-benefits-section {
+    padding: 56px 16px;
+  }
+
+  .grwm-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}

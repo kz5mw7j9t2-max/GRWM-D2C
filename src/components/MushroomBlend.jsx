@@ -82,14 +82,8 @@ export default function MushroomBlend() {
       </div>
 
       <div className="cta-button-container mushroom-cta">
-        <a className="cta-button-with-guarantee" href="https://www.ryzesuperfoods.com/products/mushroom-coffee">
+        <a className="cta-button-with-guarantee" href="/products/organic-coffee#product">
           TRY GRWM TODAY
-          <img
-            className="arrowIcon"
-            src="https://cdn.shopify.com/s/files/1/0247/8597/7449/files/right-arrow-icon.svg"
-            alt=""
-            aria-hidden="true"
-          />
         </a>
         <div className="textUnderButton">
           <img

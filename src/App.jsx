@@ -2,21 +2,65 @@ import React, { useState } from 'react';
 import AnnouncementBar from './components/AnnouncementBar';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import ProductDetail from './components/ProductDetail';
 import InfiniteBanner from './components/InfiniteBanner';
 import CalloutCard from './components/CalloutCard';
+import CoffeeBenefits from './components/CoffeeBenefits';
 import Testimonials from './components/Testimonials';
 import JournalSection from './components/JournalSection';
+import { JournalArticlePage, JournalIndexPage } from './components/JournalArticlePage';
+import { JOURNAL_POSTS } from './data/journalPosts';
 import WhoWeAre from './components/WhoWeAre';
+import OurStoryPage from './components/OurStoryPage';
+import BrandAmbassadorPage from './components/BrandAmbassadorPage';
+import OrderTrackingPage from './components/OrderTrackingPage';
+import ManageSubscriptionPage from './components/ManageSubscriptionPage';
+import CheckoutPage from './components/CheckoutPage';
+import PolicyPage from './components/PolicyPage';
+import { POLICY_PAGES } from './data/policyPages';
 import FaqSection from './components/FaqSection';
 import NewsletterSection from './components/NewsletterSection';
 import Footer from './components/Footer';
 
 export default function App() {
   const [cartOpen, setCartOpen] = useState(false);
-  const [cartItems, setCartItems] = useState([]);
+  const [cartItems, setCartItems] = useState(() => {
+    try {
+      const saved = localStorage.getItem('grwm_cart_items');
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
+  const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
+  const isProductPage = currentPath === '/products/organic-coffee';
+  const isOurStoryPage = currentPath === '/pages/our-story' || currentPath === '/our-story';
+  const isBrandAmbassadorPage =
+    currentPath === '/pages/brand-ambassador' ||
+    currentPath === '/pages/brandambassdor' ||
+    currentPath === '/brand-ambassador';
+  const isOrderTrackingPage =
+    currentPath === '/pages/order-tracking' || currentPath === '/order-tracking';
+  const isManageSubscriptionPage =
+    currentPath === '/pages/manage-subscription' || currentPath === '/manage-subscription';
+  const isCheckoutPage = currentPath === '/checkout' || currentPath === '/cart';
+  const policyPage =
+    POLICY_PAGES[currentPath] ||
+    (currentPath === '/policies/terms-of-sale' ? POLICY_PAGES['/policies/terms-of-service'] : null);
+  const journalPost = JOURNAL_POSTS[currentPath];
+  const isJournalIndex = currentPath === '/journal';
+
+  const updateCartItems = (nextItems) => {
+    setCartItems(nextItems);
+    try {
+      localStorage.setItem('grwm_cart_items', JSON.stringify(nextItems));
+    } catch {
+      // ignore storage errors
+    }
+  };
 
   const addToCart = (product) => {
-    setCartItems((items) => [...items, product]);
+    updateCartItems([...cartItems, product]);
     setCartOpen(true);
   };
 
@@ -25,14 +69,70 @@ export default function App() {
       <AnnouncementBar />
       <Header cartCount={cartItems.length} onOpenCart={() => setCartOpen(true)} />
       <main id="MainContent">
-        <Hero />
-        <InfiniteBanner />
-        <CalloutCard onAddToCart={addToCart} />
-        <Testimonials />
-        <JournalSection />
-        <WhoWeAre />
-        <FaqSection />
-        <NewsletterSection />
+        {journalPost ? (
+          <>
+            <JournalArticlePage post={journalPost} />
+            <NewsletterSection />
+          </>
+        ) : isJournalIndex ? (
+          <>
+            <JournalIndexPage />
+            <NewsletterSection />
+          </>
+        ) : isOurStoryPage ? (
+          <>
+            <OurStoryPage />
+            <NewsletterSection />
+          </>
+        ) : isBrandAmbassadorPage ? (
+          <>
+            <BrandAmbassadorPage />
+            <NewsletterSection />
+          </>
+        ) : isOrderTrackingPage ? (
+          <>
+            <OrderTrackingPage />
+            <NewsletterSection />
+          </>
+        ) : isManageSubscriptionPage ? (
+          <>
+            <ManageSubscriptionPage />
+            <NewsletterSection />
+          </>
+        ) : isCheckoutPage ? (
+          <>
+            <CheckoutPage cartItems={cartItems} onUpdateCartItems={updateCartItems} />
+            <NewsletterSection />
+          </>
+        ) : policyPage ? (
+          <>
+            <PolicyPage page={policyPage} currentPath={currentPath} />
+            <NewsletterSection />
+          </>
+        ) : isProductPage ? (
+          <>
+            <ProductDetail onAddToCart={addToCart} />
+            <InfiniteBanner />
+            <CalloutCard onAddToCart={addToCart} />
+            <CoffeeBenefits />
+            <Testimonials />
+            <JournalSection />
+            <WhoWeAre />
+            <FaqSection />
+            <NewsletterSection />
+          </>
+        ) : (
+          <>
+            <Hero />
+            <InfiniteBanner />
+            <CalloutCard onAddToCart={addToCart} />
+            <Testimonials />
+            <JournalSection />
+            <WhoWeAre />
+            <FaqSection />
+            <NewsletterSection />
+          </>
+        )}
       </main>
       <Footer />
 
@@ -85,7 +185,7 @@ export default function App() {
                     >
                       <img src={item.image} alt="" style={{ width: '72px', height: '82px', objectFit: 'cover', borderRadius: '8px' }} />
                       <strong style={{ color: '#533A2D', lineHeight: 1.2 }}>GRWM {item.name}</strong>
-                      <span style={{ color: '#5E7F69', fontWeight: 700 }}>$24</span>
+                      <span style={{ color: '#5E7F69', fontWeight: 700 }}>${item.price ?? 24}</span>
                     </div>
                   ))}
                 </div>
@@ -93,10 +193,10 @@ export default function App() {
             </div>
             <a
               className="cta-button-with-guarantee"
-              href="https://www.ryzesuperfoods.com/products/mushroom-coffee"
+              href="/checkout"
               onClick={() => setCartOpen(false)}
             >
-              SHOP GRWM COFFEE
+              CHECKOUT
             </a>
           </aside>
         </div>

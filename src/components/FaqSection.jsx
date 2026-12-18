@@ -19,20 +19,12 @@ const FAQS = [
     a: "We may be biased because we like to drink GRWM all day long. However, we recommend it first thing in the morning to support your energy, focus, and mood. It's the perfect way to start the day. It also works amazingly well as an afternoon pick-me-up. Not at all harsh like coffee, its calm energy takes you smoothly right into the evening hours.",
   },
   {
-    q: 'Does mushroom coffee contain coffee?',
-    a: 'Yes! Our shade-grown, organic arabica coffee is grown in Mexico. After carefully roasting and brewing the beans, our coffee is spray-dried into a pure instant powder before being added to our formula. It yields just 50mg of caffeine per cup of medium roast, and 80-90mg per cup of dark roast.',
-  },
-  {
     q: 'Where do you ship?',
     a: 'We currently ship domestically in the US only. We are working on expanding our shipping options as soon as possible to offer GRWM to mushroom coffee fans worldwide.',
   },
   {
     q: 'Where is it made?',
     a: 'Our company is based in Boston, MA, but our organic mushrooms are sustainably grown in California and Nevada. The other ingredients are sourced from the best suppliers in the country, being thoroughly tested for mycotoxins and heavy metals. We ship from our warehouse in Texas straight to your front door.',
-  },
-  {
-    q: 'What are the differences between mushroom coffee and regular coffee?',
-    a: 'Benefits. Benefits. Benefits. With less than half the amount of caffeine in normal coffee, mushroom coffee offers a plethora of health benefits like calmer, sharp focus, no jitters, sustained energy, immune support, gut health and a calm digestive tract. In addition, functional mushrooms offer whole-body benefits due to them being antioxidants, anti-virals, and anti-microbials.',
   },
   {
     q: 'Are functional mushrooms the same as magic mushrooms? Will they make me trip?',
@@ -56,7 +48,7 @@ export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section className="Unit203_FAQs" id="Unit203_FAQs">
+    <section className="Unit203_FAQs" id="faq">
       <div className="Unit203_FAQs-wrapper">
         <div className="info__block-container">
           <div className="info__block">

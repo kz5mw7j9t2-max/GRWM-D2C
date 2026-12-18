@@ -13,7 +13,7 @@ export default function NewsletterSection() {
   };
 
   return (
-    <section className="klaviyo-form-section">
+    <section className="klaviyo-form-section" id="newsletter">
       <div className="info__block-container">
         <div className="info__block">
           <span className="info__block-title">HOW I GRWM</span>

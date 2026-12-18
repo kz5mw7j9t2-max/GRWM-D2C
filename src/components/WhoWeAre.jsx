@@ -1,6 +1,6 @@
 import React from 'react';
 import './WhoWeAre.css';
-import storyImage from '../../images/story.jpg';
+import founderImage from '../../images/founder.jpg';
 import ambassadorImage from '../../images/ambassador.jpg';
 
 export default function WhoWeAre() {
@@ -26,19 +26,19 @@ export default function WhoWeAre() {
         <div className="media-with-text__wrapper">
           <div className="media-with-text__item">
             <div className="media-with-text__image">
-              <img src={storyImage} alt="GRWM founders sharing their story" />
+              <img src={founderImage} alt="Lily Archibald, founder of GRWM" />
             </div>
             <div className="media-with-text__text" style={{ backgroundColor: '#f9f1e9' }}>
               <h2 className="media-with-text__title">Learn More About Us</h2>
               <p className="media-with-text__paragraphs">
-                For years, both of us ran on coffee. Our coffee consumption became a dependency that actually made us
-                anxious and unsettled. <strong>We knew we needed better, so we made it.</strong>
+                For years, I ran on conventional coffee—even though it left my face puffy and gave me anxiety,
+                cramps, and stomach aches. <strong>I knew I needed something gentler, so I made it.</strong>
                 <br />
                 <br />
-                We&apos;re Andrée and Rashad, founders of GRWM, and we&apos;re here for a very simple reason: to share
-                the daily ritual that has transformed our lives for the better, with all of you.
+                I&apos;m Lily Archibald, founder of GRWM. We source premium coffee ethically and roast it fresh within
+                the week it ships, and we donate 10% of our profits to women&apos;s health and help organizations.
               </p>
-              <a href="https://www.ryzesuperfoods.com/pages/our-story" className="media-with-text__button">
+              <a href="/pages/our-story" className="media-with-text__button">
                 VIEW MORE
               </a>
             </div>
@@ -58,7 +58,7 @@ export default function WhoWeAre() {
                 Enjoy discounts for your followers, commission earnings on the sales you drive, first access to product
                 launches, and more! If you’re already sharing your GRWM routine, you’re in the right place.
               </p>
-              <a href="https://www.ryzesuperfoods.com/pages/brandambassdor" className="media-with-text__button">
+              <a href="/pages/brand-ambassador" className="media-with-text__button">
                 VIEW MORE
               </a>
             </div>

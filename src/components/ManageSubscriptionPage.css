@@ -1,0 +1,343 @@
+.grwm-sub-page {
+  background-color: #FCFBF3;
+  color: #533A2D;
+  font-family: var(--fontFont, 'Sofia Pro', sans-serif);
+  padding: 64px 24px 88px;
+}
+
+.grwm-sub-container {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grwm-sub-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.grwm-sub-title {
+  margin: 0 0 12px;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #533A2D;
+}
+
+.grwm-sub-subtitle {
+  margin: 0 auto;
+  max-width: 340px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #6B574B;
+}
+
+/* Main Auth Card */
+.grwm-sub-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5DDD3;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 28px rgba(83, 58, 45, 0.05);
+}
+
+.grwm-sub-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.grwm-sub-input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #DCD2C7;
+  background-color: #FFFFFF;
+  font-family: inherit;
+  font-size: 15px;
+  color: #533A2D;
+}
+
+.grwm-sub-input::placeholder {
+  color: #9A8B7E;
+}
+
+.grwm-sub-input:focus {
+  outline: none;
+  border-color: #5E7F69;
+  box-shadow: 0 0 0 3px rgba(94, 127, 105, 0.16);
+}
+
+.grwm-sub-btn {
+  width: 100%;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #294A35 0%, #5E7F69 100%);
+  color: #FCFBF3;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.grwm-sub-btn:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.grwm-sub-lock-note {
+  margin: 14px auto 0;
+  max-width: 260px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #7A6659;
+  text-align: center;
+}
+
+.grwm-sub-lock-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.grwm-sub-sent-box {
+  padding: 16px;
+  border-radius: 10px;
+  background-color: #F3FAF6;
+  border: 1px solid #CCE8D7;
+  color: #294A35;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.grwm-sub-sent-box strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.grwm-sub-divider {
+  border: none;
+  border-top: 1px solid #EDE5DC;
+  margin: 24px 0 20px;
+}
+
+.grwm-sub-perks-title {
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #533A2D;
+}
+
+.grwm-sub-actions-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.grwm-sub-action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.grwm-sub-action-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #F3FAF6;
+  border: 1px solid #DCEEE3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5E7F69;
+}
+
+.grwm-sub-action-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #533A2D;
+}
+
+.grwm-sub-notice {
+  background-color: #F9F1E9;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #533A2D;
+  text-align: center;
+}
+
+.grwm-sub-notice svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #5E7F69;
+}
+
+/* Helper links below card */
+.grwm-sub-links {
+  margin: 22px 0 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #6B574B;
+}
+
+.grwm-sub-links a {
+  color: #5E7F69;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.grwm-sub-links a:hover {
+  text-decoration: underline;
+}
+
+/* Community Banner */
+.grwm-sub-community {
+  width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #5E7F69;
+  border-radius: 16px;
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 24px;
+  align-items: center;
+  box-shadow: 0 8px 24px rgba(41, 74, 53, 0.06);
+}
+
+.grwm-sub-community__media {
+  position: relative;
+  height: 210px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #294A35;
+}
+
+.grwm-sub-community__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.grwm-sub-community__media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(41, 28, 22, 0.72) 0%, rgba(41, 28, 22, 0.18) 65%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+  color: #FCFBF3;
+}
+
+.grwm-sub-community__media-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.grwm-sub-community__media-sub {
+  margin: 4px 0 0;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.grwm-sub-community__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-right: 8px;
+}
+
+.grwm-sub-community__heading {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #533A2D;
+}
+
+.grwm-sub-community__copy {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #6B574B;
+}
+
+.grwm-sub-community__cta {
+  margin-top: 6px;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #294A35 0%, #5E7F69 100%);
+  color: #FCFBF3;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.grwm-sub-community__cta:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 640px) {
+  .grwm-sub-page {
+    padding: 44px 16px 64px;
+  }
+
+  .grwm-sub-title {
+    font-size: 30px;
+  }
+
+  .grwm-sub-card {
+    padding: 22px 18px;
+  }
+
+  .grwm-sub-community {
+    grid-template-columns: 1fr;
+  }
+
+  .grwm-sub-community__body {
+    padding-right: 0;
+  }
+}

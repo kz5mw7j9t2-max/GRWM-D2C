@@ -40,7 +40,7 @@ export default function Hero() {
               </div>
 
               <div className="cta-button-container">
-                <a className="cta-button-with-guarantee" href="https://www.ryzesuperfoods.com/products/mushroom-coffee">
+                <a className="cta-button-with-guarantee" href="/products/organic-coffee#product">
                   TRY GRWM TODAY
                   <img
                     className="arrowIcon"
@@ -63,7 +63,7 @@ export default function Hero() {
         </div>
 
         <div className="hero_image">
-          <a href="https://www.ryzesuperfoods.com/products/mushroom-coffee" className="image_link">
+          <a href="/products/organic-coffee#product" className="image_link">
             <img src={grwmChristmasBanner} alt="GRWM Mushroom Coffee Christmas Sale" />
           </a>
         </div>

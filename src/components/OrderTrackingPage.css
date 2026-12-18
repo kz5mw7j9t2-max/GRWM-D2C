@@ -1,0 +1,237 @@
+.grwm-tracking-page {
+  background-color: #FCFBF3;
+  color: #533A2D;
+  font-family: var(--fontFont, 'Sofia Pro', sans-serif);
+  padding: 72px 24px 88px;
+}
+
+.grwm-tracking-container {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grwm-tracking-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.grwm-tracking-eyebrow {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5E7F69;
+}
+
+.grwm-tracking-title {
+  margin: 0 0 14px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.12;
+  color: #533A2D;
+}
+
+.grwm-tracking-title span {
+  color: #5E7F69;
+}
+
+.grwm-tracking-subtitle {
+  margin: 0 auto;
+  max-width: 440px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #533A2D;
+}
+
+.grwm-tracking-card {
+  width: 100%;
+  max-width: 560px;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  padding: 36px;
+  box-shadow: 0 12px 36px rgba(83, 58, 45, 0.08);
+  border: 1px solid rgba(83, 58, 45, 0.06);
+}
+
+.grwm-tracking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.grwm-tracking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.grwm-tracking-field label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #533A2D;
+}
+
+.grwm-tracking-field input {
+  width: 100%;
+  padding: 15px 16px;
+  border-radius: 10px;
+  border: 1px solid #DFD5CA;
+  background-color: #FCFBF3;
+  font-family: inherit;
+  font-size: 16px;
+  color: #533A2D;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.grwm-tracking-field input::placeholder {
+  color: #9A8B7E;
+}
+
+.grwm-tracking-field input:focus {
+  outline: none;
+  border-color: #5E7F69;
+  box-shadow: 0 0 0 3px rgba(94, 127, 105, 0.18);
+  background-color: #FFFFFF;
+}
+
+.grwm-tracking-helper {
+  margin: 0;
+  font-size: 13px;
+  color: #7A6659;
+  line-height: 1.4;
+}
+
+.grwm-tracking-submit {
+  margin-top: 4px;
+  width: 100%;
+  padding: 18px 24px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #294A35 0%, #5E7F69 100%);
+  color: #FCFBF3;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.grwm-tracking-submit:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(41, 74, 53, 0.24);
+}
+
+.grwm-tracking-footer-note {
+  margin: 24px 0 0;
+  font-size: 15px;
+  color: #533A2D;
+  text-align: center;
+}
+
+.grwm-tracking-footer-note a,
+.grwm-tracking-footer-note button {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  color: #5E7F69;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.grwm-tracking-footer-note a:hover,
+.grwm-tracking-footer-note button:hover {
+  text-decoration: underline;
+}
+
+/* Result state */
+.grwm-tracking-result {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 14px;
+  background-color: #F3FAF6;
+  border: 1px solid #CCE8D7;
+  color: #294A35;
+}
+
+.grwm-tracking-result__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.grwm-tracking-result__order {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.grwm-tracking-result__badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: #5E7F69;
+  color: #FCFBF3;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.grwm-tracking-result__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.grwm-tracking-step {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  border: 1px solid #D9EDE1;
+  font-size: 13px;
+}
+
+.grwm-tracking-step strong {
+  display: block;
+  margin-bottom: 2px;
+  color: #294A35;
+}
+
+.grwm-tracking-step span {
+  color: #5E7F69;
+  font-size: 12px;
+}
+
+@media (max-width: 640px) {
+  .grwm-tracking-page {
+    padding: 48px 16px 64px;
+  }
+
+  .grwm-tracking-title {
+    font-size: 36px;
+  }
+
+  .grwm-tracking-card {
+    padding: 24px 20px;
+  }
+
+  .grwm-tracking-result__steps {
+    grid-template-columns: 1fr;
+  }
+}
